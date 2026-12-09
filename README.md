@@ -82,6 +82,7 @@
 - [Universalmutator](https://github.com/agroce/universalmutator) - A mutation testing utility for TON smart contracts written in Tolk, FunC and Tact, with support for custom mutation rules. Helps evaluate test robustness and identify weaknesses in test coverage.
 - [TON Jetton Risk API](https://github.com/mrvlyouknowwho/ton-jetton-risk-api) – A pay-per-call API that screens TON jettons for rug/honeypot risk (mint authority, holder concentration, DEX liquidity, taxable transfers) before you trade. Open docs, free trial.
 - [RugLens](https://github.com/mrvlyouknowwho/ruglens) – A Telegram bot (@RugLens_bot) that screens TON jettons and EVM tokens for rug/honeypot risk in chat: mint authority, admin keys, holder concentration, DEX liquidity, live sell simulation. MIT, self-hostable.
+- [IMBA Wallet KYT & Agent MCP](https://github.com/IMBAwallet/agent-mcp) – MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519) and OpenAPI 3.0.3 providing paid KYT crypto address risk screening (`tron_usdt`, `eth`, `btc`) and spend-only agent commerce with zero crypto-withdrawal endpoints.
 
 ## Skills
 
